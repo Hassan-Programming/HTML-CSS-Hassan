@@ -973,7 +973,6 @@ nav .nav-container .nav-btn button:hover {
   color: #202d7d;
 }
 .container-footer .container-contact {
-  border: 1px solid red;
   width: 60%;
   height: 300px;
   border-radius: 30px;
@@ -1620,3 +1619,4 @@ nav .nav-container .nav-btn button:hover {
     overflow-x: hidden;
   }
 }
+
